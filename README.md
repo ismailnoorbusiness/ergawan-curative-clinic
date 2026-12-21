@@ -1,33 +1,19 @@
-# Ergawan Curative Clinic
+# Arghawan Curative Clinic
 
-Website and clinic portal source code for [Ergawan Curative Clinic](https://ergawan-care-link.base44.app).
+A standalone, responsive clinic website built with plain HTML, CSS and JavaScript. The static website does not require Base44.
 
-## Project
+## Preview locally
+Open `index.html` in a browser, or run a static file server in this folder.
 
-- Frontend: React 19, TanStack Start, Vite, Tailwind CSS
-- Backend and hosting: Base44
-- Languages: English, Dari (Farsi), and Pashto
-- Includes public clinic pages, appointment booking, service information, contact forms, patient portal, and admin tools.
+## Hosting
+Publish the repository root with GitHub Pages, Netlify, Cloudflare Pages, or another static host.
 
-## Run locally
+## Website content
+- Clinic introduction and service highlights
+- Doctor announcement for Dr. Rahmat Shah Babak, ENT Specialist & Surgeon
+- Appointment telephone link: +93 77 793 1003
+- Clinic address: 40m Saleem Karwan Road, between Charrahi Shaheed Hangara and Saleem Karwan, Kabul, Afghanistan
+- Clinic name in Dari: کلینیک معالجوی ارغوان
 
-This project uses Base44 for its backend services. To run the full application locally, install the dependencies and connect it to the original Base44 app using an authorized Base44 account:
-
-```bash
-npm install
-npx base44 login
-npx base44 link
-npx base44 dev
-```
-
-Build:
-
-```bash
-npm run build
-```
-
-## Important
-
-This repository contains application source code. It does not contain patient records, uploaded private files, or Base44 environment secrets. Backend functionality depends on the original Base44 app and its configured data models, functions, and secrets.
-
-Never commit `.env` files, access tokens, patient data, or other credentials.
+## Notes
+The Messenger link is a placeholder and should be replaced with the clinic's confirmed Facebook Messenger page URL. The supplied logo and doctor photographs still need to be added as local assets. This static version does not include patient login, appointment database, or admin dashboard.
